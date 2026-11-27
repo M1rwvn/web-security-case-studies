@@ -29,8 +29,12 @@ Each case study follows a consistent, reproducible methodology: **discovery → 
 
 ## 📜 About Me
 
-**Marwan Soliman** — Cybersecurity Engineer | Vulnerability Analyst & Penetration Tester
-Computer Engineering student specializing in Cybersecurity Engineering, with hands-on internship experience in vulnerability assessment and penetration testing.
+**Marwan Soliman** | Cybersecurity student, Vulnerability Analyst & Penetration Tester in training
+Computer Engineering student specializing in cybersecurity, with hands-on lab practice in vulnerability assessment and penetration testing.
 
 - LinkedIn: [linkedin.com/in/marwansoliman1](https://www.linkedin.com/in/marwansoliman1)
 - Email: solimanmarwan121@gmail.com
+
+## License
+
+MIT, see `LICENSE`. The lab environments belong to PortSwigger; this repository contains only my own write-ups.
