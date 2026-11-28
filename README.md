@@ -38,3 +38,9 @@ Computer Engineering student specializing in cybersecurity, with hands-on lab pr
 ## License
 
 MIT, see `LICENSE`. The lab environments belong to PortSwigger; this repository contains only my own write-ups.
+
+## Evidence sample
+
+Real screenshots from the SQL injection case study live in [`01-sql-injection/evidence/`](01-sql-injection/evidence/). One example - fingerprinting the database version through a UNION SELECT:
+
+![The injected UNION SELECT returns the PostgreSQL version string in the product-name column, proving the injection point reaches the database](01-sql-injection/evidence/sqli-fingerprint.png)
